@@ -12,7 +12,7 @@ A modern, fast, and minimalist custom bootstrapper for Roblox. Built for players
 
 ## 📥 Installation
 
-1. Go to the **[Latest Release](https://github.com)** page.
+1. Go to the **[Latest Release](https://github.com/havalpepsi01-lab/Viora-Launcher/releases/tag/v1.0.0)** page.
 2. Download the installer (`VioraLauncher-Setup.exe`).
 3. Run the executable and follow the on-screen instructions.
 
